@@ -1,0 +1,191 @@
+* {
+    margin : 0px;
+    padding : 0px;
+    box-sizing: border-box;
+}
+section {
+    background-color:rgb(0, 255, 51);
+}
+.text {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 20vw;
+    height: 34vh;
+}
+
+.pic {
+    position: absolute;
+    left: 0px;
+    top: 35vh;
+    width: 20vw;
+    height: 65vh;
+}
+
+.slide {
+    position: absolute;
+    top: 25vh;
+    left: 45vw;
+    width: 30vw;
+    height: 30vh;
+}
+
+.swing1 {
+    position: absolute;
+    top: 30vh;
+    left: 30vw;
+    width: 10vw;
+    height: 30vh;
+}
+
+.swing2 {
+    position: absolute;
+    top: 30vh;
+    right: 10vw;
+    width: 10vw;
+    height: 30vh;
+}
+
+.bench1 {
+    position: absolute;
+    top: 32vh;
+    left: 22vw;
+    width: 2vw;
+    height: 32vh;
+}
+
+.bench2 {
+    position: absolute;
+    bottom: 2vh;
+    right: 15vw;
+    width: 22vw;
+    height: 4vh;
+}
+
+.toilet {
+    position: absolute;
+    top: 0vh;
+    right: 0vw;
+    width: 5vw;
+    height: 34vh;
+}
+
+.kid {
+    position: absolute;
+    top: 35vh;
+    right: 0vw;
+    width: 5vw;
+    height: 65vh;
+}
+
+.square {
+    position: absolute;
+    top: 3vh;
+    left: 22vw;
+    width: 5vw;
+    height: 8vh;
+}
+
+.seesaw1 {
+    position: absolute;
+    top: 5vh;
+    left: 43vw;
+    width: 20vw;
+    height: 5vh;
+}
+
+.seesaw2 {
+    position: absolute;
+    top: 5vh;
+    left: 68vw;
+    width: 20vw;
+    height: 5vh;
+}
+
+.thing1 {
+    position: absolute;
+    bottom: 9vh;
+    left: 55vw;
+    width: 5vw;
+    height: 8vh;
+}
+
+.thing2 {
+    position: absolute;
+    bottom: 9vh;
+    left: 65vw;
+    width: 5vw;
+    height:8vh;
+}
+
+.thing3 {
+    position: absolute;
+    bottom: 9vh;
+    left: 75vw;
+    width: 5vw;
+    height:8vh;
+}
+
+@media screen and (max-width: 1000px) {
+    .text {
+        width: 22vw;
+        height: 34vh;
+    }
+
+    .pic {
+        width: 22vw;
+    }
+
+    .slide {
+        left: 43vw;
+        width: 32vw;
+    }
+
+    .swing1 {
+        left: 29vw;
+        width: 11vw;
+    }
+
+    .swing2 {
+        right: 8vw;
+        width: 11vw;
+    }
+
+    .bench1 {
+        left: 23vw;
+        width: 3vw;
+    }
+
+    .bench2 {
+        width: 24vw;
+    }
+
+    .toilet,
+    .kid {
+        width: 6vw;
+    }
+}
+
+
+.playground {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+@media screen and (max-width: 600px) {
+    body {
+        overflow: hidden;
+    }
+
+    .playground {
+        position: absolute;
+        width: 100vh;
+        height: 100vw;
+        top: 0;
+        left: 100vw;
+        transform-origin: top left;
+        transform: rotate(90deg);
+    }
+}
+
